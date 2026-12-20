@@ -1,5 +1,10 @@
 # BlueArcade - Capture The Wool
 
+> [!WARNING]
+> **This legacy module is deprecated.** Starting with BlueArcade 3.7.0, only the universal modules (`.bamodule`) are maintained. This `.jar` version will not receive further updates or fixes.
+>
+> An installed copy keeps loading, but BlueArcade 3.7.0 and later no longer download `.jar` modules from the store. We recommend switching to the [universal version of this module](https://github.com/BluevaDevelopment/BlueArcade_Modules/tree/main/modules/capture_the_wool).
+
 This resource is a **BlueArcade 3 module** and requires the core plugin to run.
 Get BlueArcade 3 here: https://blueva.net/store/blue-arcade
 
